@@ -1,6 +1,6 @@
 module github.com/hiroxto/epgstation-slack-notification
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/k0kubun/pp/v3 v3.5.4
