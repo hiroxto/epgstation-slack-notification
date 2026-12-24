@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/k0kubun/pp/v3 v3.5.5
 	github.com/kelseyhightower/envconfig v1.4.0
-	github.com/slack-go/slack v0.33.0
+	github.com/slack-go/slack v0.36.0
 	github.com/urfave/cli/v3 v3.16.1
 	gopkg.in/yaml.v3 v3.0.1
 )
